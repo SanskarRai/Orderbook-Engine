@@ -1,0 +1,26 @@
+# Maven build output
+target/
+*.class
+
+# IDE / editor
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.project
+.classpath
+.vscode/
+
+# H2 database files (local dev, never commit)
+data/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Scratch / local classpath exports
+cp.txt
+
+# Environment overrides (create from application.properties.example)
+application-local.properties
